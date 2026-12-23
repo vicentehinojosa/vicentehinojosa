@@ -2,7 +2,7 @@
   <img src="./scanner.svg" alt="Animated red scanner" width="800">
 </p>
 
-<h1 align="center">Vicente Hinojosa</h1>
+<h1 align="center"><img src="./profile-title.svg" alt="Vicente Hinojosa — IPCA Research Studio" width="800"></h1>
 
 <p align="center">
   <strong>Artist · Writer · AI Philosophy &amp; Independent Research</strong><br>
