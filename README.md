@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Artist · Writer · AI Philosophy &amp; Independent Research</strong><br>
-  MA Philosophy, Gonzaga University
+  MA Philosophy student, Gonzaga University
 </p>
 
 <p align="center">
@@ -42,6 +42,8 @@ Four public working papers on SSRN:
 | [Beyond the Authorization Horizon](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6571286) | Delegated authority and accountability in agentic finance |
 | [Marks Without Hands](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278) | The distinction between properties of an artifact and the maker's achievements |
 | [The Broken Window](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362578) | Human agency, authorship, and the institutional role of process evidence |
+
+[Full bibliography](./PUBLICATIONS.md) · [BibTeX citations](./publications.bib)
 
 ### Building and exploring
 
