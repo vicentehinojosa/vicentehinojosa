@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 176" width="800" height="176" role="img" aria-labelledby="title desc">
+  <title id="title">Vicente Hinojosa</title>
+  <desc id="desc">Research studio of the Institute for Process-Centered Accountability. Ivory serif lettering on charcoal, a warm gold and red accent, and a fine technical grid.</desc>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171719"/>
+      <stop offset="1" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#cfc5b4" stroke-opacity=".055" stroke-width=".6"/>
+    </pattern>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9d6b42"/>
+      <stop offset=".5" stop-color="#d4b179"/>
+      <stop offset="1" stop-color="#9d6b42"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="176" rx="4" fill="url(#ground)"/>
+  <rect width="800" height="176" rx="4" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="174" rx="4" fill="none" stroke="#3e3831"/>
+  <g fill="none" stroke="#8d6d4b" stroke-width="1">
+    <path d="M18 45V18H92 M708 18H782V45 M18 131V158H92 M708 158H782V131"/>
+  </g>
+  <path d="M115 39H291 M509 39H685" stroke="#9d6b42" stroke-opacity=".65" stroke-width=".8"/>
+  <text x="400" y="43" font-family="'Courier New', monospace" font-size="12" font-weight="bold" letter-spacing="3" text-anchor="middle" fill="#d7b47d">IPCA / RESEARCH STUDIO</text>
+  <text x="400" y="104" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="-.9" text-anchor="middle" fill="#f0e4cf">Vicente Hinojosa</text>
+  <path d="M184 121H616" stroke="url(#trace)" stroke-width="1.1"/>
+  <circle cx="400" cy="121" r="3.2" fill="#ff5935"/>
+  <text x="400" y="148" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2.6" text-anchor="middle" fill="#c7b79f">INTENTION  /  ACTION  /  OUTCOME</text>
+</svg>
