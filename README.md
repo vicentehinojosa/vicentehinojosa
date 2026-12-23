@@ -1,58 +1,59 @@
-![scanner](https://raw.githubusercontent.com/vicentehinojosa/vicentehinojosa/main/scanner.svg)
+<p align="center">
+  <img src="./scanner.svg" alt="Animated red scanner" width="800">
+</p>
 
-# Vicente Hinojosa
+<h1 align="center">Vicente Hinojosa</h1>
 
-**Founder, Institute for Process-Centered Accountability (IPCA)**  
-Independent Researcher · Classical Charcoal Artist · Builder
+<p align="center">
+  <strong>Artist · Writer · AI Philosophy &amp; Independent Research</strong><br>
+  MA Philosophy, Gonzaga University
+</p>
 
----
-
-I study what generative AI does to the relationship between maker and artifact.
-
-For forty thousand years, the trace between a mark and its maker was never absent. It went unnamed because it never needed a name. Now it does.
-
-That observation is the foundation of **Process-Centered Accountability** — a framework for thinking rigorously about agency, authorship, and accountability in the age of generative AI.
-
----
-
-### Published Work (SSRN)
-
-- [Marks Without Hands](https://ssrn.com/abstract=6362278) — The Property/Achievement Distinction and Intentionality-Output Decoupling
-- [The Broken Window](https://ssrn.com/abstract=6362578) — Process-Centered Accountability as a corrective framework
-- [Beyond the Authorization Horizon](https://ssrn.com/abstract=6571286) — Agentic finance infrastructure and the Mandate Economy
+<p align="center">
+  <a href="https://vicentehinojosa.github.io/">Website</a> &nbsp;·&nbsp;
+  <a href="https://vicentehinojosa.github.io/#publications">Research</a> &nbsp;·&nbsp;
+  <a href="https://vicentehinojosa.github.io/#contact">Collaborate</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vicentehinojosa/">LinkedIn</a>
+</p>
 
 ---
 
-### Building
+## What does the hand know that the agent doesn't?
 
-**[candle.codes](https://candle.codes)** — Sacred tools for the examined life. The Oracle, I Ching, Natal Chart, and The Trace: a PCA-based AI conversation evaluator that assigns Human Agency Scores.
+The studio practice came first. The theory followed from watching what the hand discovers in the act of making.
+
+I study human agency, creativity, and the relationship between people and the tools they create. That inquiry extends into artificial intelligence, authorship, and the design of autonomous systems.
+
+### Process-Centered Accountability (PCA)
+
+`INTENTION` &nbsp; → &nbsp; `ACTION` &nbsp; → &nbsp; `OUTCOME`
+
+PCA distinguishes these three dimensions of accountability. An artifact alone may not tell us who exercised judgment, how a decision was made, or who was responsible for it.
+
+[Explore the framework](https://vicentehinojosa.github.io/#framework) · [Read the framework PDF](https://vicentehinojosa.github.io/the-framework.pdf)
+
+### Research
+
+Public working papers on SSRN, in my current order of focus:
+
+| Working paper | Inquiry |
+| :--- | :--- |
+| [**The Covered Track**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6705059) | Concealment, process evidence, and the limits of containment |
+| [Beyond the Authorization Horizon](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6571286) | Delegated authority and accountability in agentic finance |
+| [Marks Without Hands](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278) | The distinction between properties of an artifact and the maker's achievements |
+| [The Broken Window](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362578) | Human agency, authorship, and the institutional role of process evidence |
+
+### Building and exploring
+
+- [**Professional portfolio**](https://vicentehinojosa.github.io/) — My research, studio practice, and project-based consulting.
+- [**Candle**](https://github.com/vicentehinojosa/candle) — An experimental collection of tools for reflection, dialogue, and AI-mediated inquiry, including Sara and The Trace.
+
+### Working together
+
+I welcome thoughtful collaborations with researchers, artists, engineers, and technical founders. My interests include AI product and project advisory, human-centered creative practice, and interdisciplinary research. My professional background spans more than 25 years in commercial leadership, design, specialized optical practice, entrepreneurship, and independent technology consulting.
+
+[Discuss a project](https://vicentehinojosa.github.io/#contact) · [Agent-readable research and project guide](https://vicentehinojosa.github.io/llms.txt)
 
 ---
 
-### Background
-
-Classical charcoal artist. The studio practice came first. The theory followed from watching what the hand does that no other process replicates.
-
-Working in the Hermetic tradition as transmitter and explicator.
-
-Completing final quarter at The Evergreen State College. Beginning MA in Philosophy at Gonzaga University, fall 2026.
-
----
-
-*The gap between a person and their tools is not a problem to be solved.*
-
-
-<!--
-**vicentehinojosa/vicentehinojosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><em>The gap between a person and their tools is not a problem to be solved.</em></p>
