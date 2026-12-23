@@ -28,13 +28,13 @@ I study human agency, creativity, and the relationship between people and the to
 
 `INTENTION` &nbsp; → &nbsp; `ACTION` &nbsp; → &nbsp; `OUTCOME`
 
-PCA distinguishes these three dimensions of accountability. An artifact alone may not tell us who exercised judgment, how a decision was made, or who was responsible for it.
+I developed PCA through the Institute for Process-Centered Accountability (IPCA), my independent research initiative. It distinguishes these three dimensions of accountability. An artifact alone may not tell us who exercised judgment, how a decision was made, or who was responsible for it.
 
 [Explore the framework](https://vicentehinojosa.github.io/#framework) · [Read the framework PDF](https://vicentehinojosa.github.io/the-framework.pdf)
 
 ### Research
 
-Public working papers on SSRN, in my current order of focus:
+Four public working papers on SSRN:
 
 | Working paper | Inquiry |
 | :--- | :--- |
